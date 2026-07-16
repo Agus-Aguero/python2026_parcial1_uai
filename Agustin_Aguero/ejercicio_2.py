@@ -1,4 +1,3 @@
-
 def pedir_entero():
     while True:
         try:
